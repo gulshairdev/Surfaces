@@ -8,6 +8,7 @@ from .test_functions import (
     KNeighborsRegressorFunction,
     LightGBMRegressorFunction,
     RandomForestRegressorFunction,
+    RegressionPreprocessingFunction,
     SVMRegressorFunction,
 )
 
@@ -16,6 +17,7 @@ __all__ = [
     "GradientBoostingRegressorFunction",
     "KNeighborsRegressorFunction",
     "RandomForestRegressorFunction",
+    "RegressionPreprocessingFunction",
     "SVMRegressorFunction",
     "LightGBMRegressorFunction",
 ]

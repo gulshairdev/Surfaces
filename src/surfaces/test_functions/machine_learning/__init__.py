@@ -42,6 +42,7 @@ if _HAS_SKLEARN:
         RandomForestImageClassifierFunction,
         RandomForestRegressorFunction,
         RandomForestTSClassifierFunction,
+        RegressionPreprocessingFunction,
         SimpleCNNClassifierFunction,
         SVMClassifierFunction,
         SVMImageClassifierFunction,
@@ -66,6 +67,7 @@ if _HAS_SKLEARN:
         "GradientBoostingRegressorFunction",
         "KNeighborsRegressorFunction",
         "RandomForestRegressorFunction",
+        "RegressionPreprocessingFunction",
         "SVMRegressorFunction",
         "LightGBMRegressorFunction",
         # Time-series - Forecasting
@@ -107,6 +109,7 @@ if _HAS_SKLEARN:
         GradientBoostingRegressorFunction,
         KNeighborsRegressorFunction,
         RandomForestRegressorFunction,
+        RegressionPreprocessingFunction,
         SVMRegressorFunction,
         LightGBMRegressorFunction,
         # Time-series - Forecasting

@@ -42,6 +42,7 @@ Regression
    surfaces.test_functions.machine_learning.hyperparameter_optimization.tabular.regression.test_functions.k_neighbors_regressor.KNeighborsRegressorFunction
    surfaces.test_functions.machine_learning.hyperparameter_optimization.tabular.regression.test_functions.lightgbm_regressor.LightGBMRegressorFunction
    surfaces.test_functions.machine_learning.hyperparameter_optimization.tabular.regression.test_functions.random_forest_regressor.RandomForestRegressorFunction
+   surfaces.test_functions.machine_learning.hyperparameter_optimization.tabular.regression.test_functions.regression_preprocessing.RegressionPreprocessingFunction
    surfaces.test_functions.machine_learning.hyperparameter_optimization.tabular.regression.test_functions.svm_regressor.SVMRegressorFunction
 
 ----

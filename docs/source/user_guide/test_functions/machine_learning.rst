@@ -114,6 +114,33 @@ Example: Gradient Boosting Regressor
 - ``max_depth``: Maximum tree depth
 - ``learning_rate``: Shrinkage parameter
 
+Example: Regression preprocessing
+---------------------------------
+
+Compare preprocessing choices and regressors using mean cross-validated
+R². Each training fold fits its own transformations, including the
+imputer and feature selector.
+
+.. code-block:: python
+
+    from surfaces.test_functions.machine_learning import RegressionPreprocessingFunction
+
+    func = RegressionPreprocessingFunction(dataset="diabetes", cv=5)
+    score = func({
+        "imputer_strategy": "median",
+        "scaler": "standard",
+        "feature_transform": "polynomial_2",
+        "feature_selection_k": 15,
+        "model": "ridge",
+        "model__alpha": 0.1,
+    })
+
+Feature selection runs after transformation. Use ``"all"`` to keep every
+feature. A value of ``k`` at least as large as the available feature count
+also keeps them all. The ``log1p`` option preserves signs so that centered
+values below -1 are valid. Ridge, Lasso and Elastic Net use
+``model__alpha`` for regularization. Gradient boosting (``"gb"``) ignores it.
+
 Image Classification
 ====================
 
